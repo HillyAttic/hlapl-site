@@ -1,0 +1,36 @@
+Uri: https://account.templatemonster.com/cp/default.js
+File Name: C:\Downloaded Web Sites\demo.templatemonster.com\cp\default.js
+Content Type: application/javascript
+
+Uri: https://demo.templatemonster.com/demo/500130.html
+File Name: C:\Downloaded Web Sites\demo.templatemonster.com\demo\500130.html
+Content Type: text/html
+
+Uri: https://demo.templatemonster.com/favicon.ico
+File Name: C:\Downloaded Web Sites\demo.templatemonster.com\favicon.ico
+Content Type: image/x-icon
+
+Uri: https://demo.templatemonster.com/safari-pinned-tab.svg
+File Name: C:\Downloaded Web Sites\demo.templatemonster.com\safari-pinned-tab.svg
+Content Type: image/svg+xml
+
+Uri: https://s.tmimgcdn.com/scr/1200x627/500100/lawify-law-firm-amp-legal-services-html-template_500130-original.png
+File Name: C:\Downloaded Web Sites\demo.templatemonster.com\scr\1200x627\500100\lawify-law-firm-amp-legal-services-html-template_500130-original.png
+Content Type: image/jpeg
+
+Uri: https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516
+File Name: C:\Downloaded Web Sites\demo.templatemonster.com\beacon.min.js\v8c78df7c7c0f484497ecbca7046644da1771523124516
+Content Type: text/javascript
+
+Uri: https://www.templatemonster.com/assets/css/demo-04e323aa87adcd791f39.css
+File Name: C:\Downloaded Web Sites\demo.templatemonster.com\assets\css\demo-04e323aa87adcd791f39.css
+Content Type: text/css
+
+Uri: https://www.templatemonster.com/assets/js/commons-a6eacdce2af96cff47d4.js
+File Name: C:\Downloaded Web Sites\demo.templatemonster.com\assets\js\commons-a6eacdce2af96cff47d4.js
+Content Type: application/javascript
+
+Uri: https://www.templatemonster.com/assets/js/demo-bb63a11f8f3bf5b02379.js
+File Name: C:\Downloaded Web Sites\demo.templatemonster.com\assets\js\demo-bb63a11f8f3bf5b02379.js
+Content Type: application/javascript
+

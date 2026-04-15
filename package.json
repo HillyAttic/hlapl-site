@@ -1,0 +1,13 @@
+{
+  "name": "hlapl-site",
+  "version": "1.0.0",
+  "description": "Law firm website",
+  "scripts": {
+    "dev": "wrangler pages dev .",
+    "deploy": "wrangler pages deploy .",
+    "deploy:worker": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}

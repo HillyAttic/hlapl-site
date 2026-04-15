@@ -1,0 +1,9 @@
+name = "hlapl-form-handler"
+main = "functions/api/contact.js"
+compatibility_date = "2026-04-15"
+
+[env.production]
+vars = { ENVIRONMENT = "production" }
+
+# Add your Resend API key as a secret:
+# wrangler secret put RESEND_API_KEY

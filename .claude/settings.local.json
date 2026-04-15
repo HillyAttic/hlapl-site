@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:www.flaticon.com)",
+      "WebFetch(domain:api.iconify.design)",
+      "Bash(convert favicon.svg -define icon:auto-resize=16,32,48 favicon.ico)",
+      "Bash(node convert-favicon.js)"
+    ]
+  }
+}
